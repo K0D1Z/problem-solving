@@ -21,6 +21,7 @@
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/K0D1Z/problem-solving/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 | [2892-check-if-array-is-good](https://github.com/K0D1Z/problem-solving/tree/master/2892-check-if-array-is-good) |
 | [2902-max-pair-sum-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2902-max-pair-sum-in-an-array) |
+| [3206-find-common-elements-between-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/3206-find-common-elements-between-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -40,6 +41,7 @@
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/K0D1Z/problem-solving/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 | [2892-check-if-array-is-good](https://github.com/K0D1Z/problem-solving/tree/master/2892-check-if-array-is-good) |
 | [2902-max-pair-sum-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2902-max-pair-sum-in-an-array) |
+| [3206-find-common-elements-between-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/3206-find-common-elements-between-two-arrays) |
 ## String
 |  |
 | ------- |
