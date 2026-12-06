@@ -47,6 +47,7 @@
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/K0D1Z/problem-solving/tree/master/0006-zigzag-conversion) |
+| [0168-excel-sheet-column-title](https://github.com/K0D1Z/problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/K0D1Z/problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0451-sort-characters-by-frequency](https://github.com/K0D1Z/problem-solving/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/K0D1Z/problem-solving/tree/master/0500-keyboard-row) |
@@ -78,6 +79,7 @@
 ## Math
 |  |
 | ------- |
+| [0168-excel-sheet-column-title](https://github.com/K0D1Z/problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/K0D1Z/problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0592-fraction-addition-and-subtraction](https://github.com/K0D1Z/problem-solving/tree/master/0592-fraction-addition-and-subtraction) |
 | [1500-count-largest-group](https://github.com/K0D1Z/problem-solving/tree/master/1500-count-largest-group) |
