@@ -59,6 +59,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/K0D1Z/problem-solving/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0349-intersection-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/K0D1Z/problem-solving/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 ## Binary Search
@@ -141,4 +142,8 @@
 |  |
 | ------- |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/K0D1Z/problem-solving/tree/master/3860-resulting-string-after-adjacent-removals) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/K0D1Z/problem-solving/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
