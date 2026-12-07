@@ -133,10 +133,12 @@
 ## Tree
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Breadth-First Search
 |  |
@@ -145,9 +147,14 @@
 ## Stack
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/K0D1Z/problem-solving/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Linked List
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/K0D1Z/problem-solving/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
