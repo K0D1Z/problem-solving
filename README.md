@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/K0D1Z/problem-solving/tree/master/0048-rotate-image) |
 | [0349-intersection-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0500-keyboard-row](https://github.com/K0D1Z/problem-solving/tree/master/0500-keyboard-row) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
@@ -85,6 +86,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/K0D1Z/problem-solving/tree/master/0048-rotate-image) |
 | [0168-excel-sheet-column-title](https://github.com/K0D1Z/problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/K0D1Z/problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0592-fraction-addition-and-subtraction](https://github.com/K0D1Z/problem-solving/tree/master/0592-fraction-addition-and-subtraction) |
@@ -167,5 +169,6 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/K0D1Z/problem-solving/tree/master/0048-rotate-image) |
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/K0D1Z/problem-solving/tree/master/1476-count-negative-numbers-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
