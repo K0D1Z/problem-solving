@@ -74,6 +74,7 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/K0D1Z/problem-solving/tree/master/0367-valid-perfect-square) |
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/K0D1Z/problem-solving/tree/master/1476-count-negative-numbers-in-a-sorted-matrix) |
 ## Sorting
 |  |
@@ -89,6 +90,7 @@
 | [0048-rotate-image](https://github.com/K0D1Z/problem-solving/tree/master/0048-rotate-image) |
 | [0168-excel-sheet-column-title](https://github.com/K0D1Z/problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/K0D1Z/problem-solving/tree/master/0171-excel-sheet-column-number) |
+| [0367-valid-perfect-square](https://github.com/K0D1Z/problem-solving/tree/master/0367-valid-perfect-square) |
 | [0592-fraction-addition-and-subtraction](https://github.com/K0D1Z/problem-solving/tree/master/0592-fraction-addition-and-subtraction) |
 | [1500-count-largest-group](https://github.com/K0D1Z/problem-solving/tree/master/1500-count-largest-group) |
 | [3625-stone-removal-game](https://github.com/K0D1Z/problem-solving/tree/master/3625-stone-removal-game) |
