@@ -12,6 +12,7 @@
 | [0829-subdomain-visit-count](https://github.com/K0D1Z/problem-solving/tree/master/0829-subdomain-visit-count) |
 | [0906-walking-robot-simulation](https://github.com/K0D1Z/problem-solving/tree/master/0906-walking-robot-simulation) |
 | [1001-n-repeated-element-in-size-2n-array](https://github.com/K0D1Z/problem-solving/tree/master/1001-n-repeated-element-in-size-2n-array) |
+| [1112-find-words-that-can-be-formed-by-characters](https://github.com/K0D1Z/problem-solving/tree/master/1112-find-words-that-can-be-formed-by-characters) |
 | [1319-unique-number-of-occurrences](https://github.com/K0D1Z/problem-solving/tree/master/1319-unique-number-of-occurrences) |
 | [1392-find-the-difference-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/1392-find-the-difference-of-two-arrays) |
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/K0D1Z/problem-solving/tree/master/1476-count-negative-numbers-in-a-sorted-matrix) |
@@ -38,6 +39,7 @@
 | [0829-subdomain-visit-count](https://github.com/K0D1Z/problem-solving/tree/master/0829-subdomain-visit-count) |
 | [0906-walking-robot-simulation](https://github.com/K0D1Z/problem-solving/tree/master/0906-walking-robot-simulation) |
 | [1001-n-repeated-element-in-size-2n-array](https://github.com/K0D1Z/problem-solving/tree/master/1001-n-repeated-element-in-size-2n-array) |
+| [1112-find-words-that-can-be-formed-by-characters](https://github.com/K0D1Z/problem-solving/tree/master/1112-find-words-that-can-be-formed-by-characters) |
 | [1319-unique-number-of-occurrences](https://github.com/K0D1Z/problem-solving/tree/master/1319-unique-number-of-occurrences) |
 | [1392-find-the-difference-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/1392-find-the-difference-of-two-arrays) |
 | [1500-count-largest-group](https://github.com/K0D1Z/problem-solving/tree/master/1500-count-largest-group) |
@@ -62,6 +64,7 @@
 | [0592-fraction-addition-and-subtraction](https://github.com/K0D1Z/problem-solving/tree/master/0592-fraction-addition-and-subtraction) |
 | [0812-rotate-string](https://github.com/K0D1Z/problem-solving/tree/master/0812-rotate-string) |
 | [0829-subdomain-visit-count](https://github.com/K0D1Z/problem-solving/tree/master/0829-subdomain-visit-count) |
+| [1112-find-words-that-can-be-formed-by-characters](https://github.com/K0D1Z/problem-solving/tree/master/1112-find-words-that-can-be-formed-by-characters) |
 | [1797-goal-parser-interpretation](https://github.com/K0D1Z/problem-solving/tree/master/1797-goal-parser-interpretation) |
 | [1944-truncate-sentence](https://github.com/K0D1Z/problem-solving/tree/master/1944-truncate-sentence) |
 | [1954-replace-all-digits-with-characters](https://github.com/K0D1Z/problem-solving/tree/master/1954-replace-all-digits-with-characters) |
@@ -130,6 +133,7 @@
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/K0D1Z/problem-solving/tree/master/0451-sort-characters-by-frequency) |
 | [0829-subdomain-visit-count](https://github.com/K0D1Z/problem-solving/tree/master/0829-subdomain-visit-count) |
+| [1112-find-words-that-can-be-formed-by-characters](https://github.com/K0D1Z/problem-solving/tree/master/1112-find-words-that-can-be-formed-by-characters) |
 | [1500-count-largest-group](https://github.com/K0D1Z/problem-solving/tree/master/1500-count-largest-group) |
 | [1848-sum-of-unique-elements](https://github.com/K0D1Z/problem-solving/tree/master/1848-sum-of-unique-elements) |
 | [2308-divide-array-into-equal-pairs](https://github.com/K0D1Z/problem-solving/tree/master/2308-divide-array-into-equal-pairs) |
