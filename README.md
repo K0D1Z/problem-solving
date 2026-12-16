@@ -161,15 +161,18 @@
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Stack
 |  |
@@ -184,6 +187,7 @@
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 ## Matrix
 |  |
 | ------- |
