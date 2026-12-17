@@ -29,6 +29,7 @@
 | [2892-check-if-array-is-good](https://github.com/K0D1Z/problem-solving/tree/master/2892-check-if-array-is-good) |
 | [2902-max-pair-sum-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2902-max-pair-sum-in-an-array) |
 | [3206-find-common-elements-between-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/3206-find-common-elements-between-two-arrays) |
+| [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/K0D1Z/problem-solving/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,6 +56,7 @@
 | [2892-check-if-array-is-good](https://github.com/K0D1Z/problem-solving/tree/master/2892-check-if-array-is-good) |
 | [2902-max-pair-sum-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2902-max-pair-sum-in-an-array) |
 | [3206-find-common-elements-between-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/3206-find-common-elements-between-two-arrays) |
+| [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/K0D1Z/problem-solving/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
 ## String
 |  |
 | ------- |
@@ -96,6 +98,7 @@
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/K0D1Z/problem-solving/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2892-check-if-array-is-good](https://github.com/K0D1Z/problem-solving/tree/master/2892-check-if-array-is-good) |
+| [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/K0D1Z/problem-solving/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
 ## Math
 |  |
 | ------- |
@@ -195,4 +198,8 @@
 | ------- |
 | [0048-rotate-image](https://github.com/K0D1Z/problem-solving/tree/master/0048-rotate-image) |
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/K0D1Z/problem-solving/tree/master/1476-count-negative-numbers-in-a-sorted-matrix) |
+## Greedy
+|  |
+| ------- |
+| [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/K0D1Z/problem-solving/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
 <!---LeetCode Topics End-->
