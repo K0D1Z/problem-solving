@@ -63,6 +63,7 @@
 | [0171-excel-sheet-column-number](https://github.com/K0D1Z/problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0451-sort-characters-by-frequency](https://github.com/K0D1Z/problem-solving/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/K0D1Z/problem-solving/tree/master/0500-keyboard-row) |
+| [0504-base-7](https://github.com/K0D1Z/problem-solving/tree/master/0504-base-7) |
 | [0592-fraction-addition-and-subtraction](https://github.com/K0D1Z/problem-solving/tree/master/0592-fraction-addition-and-subtraction) |
 | [0812-rotate-string](https://github.com/K0D1Z/problem-solving/tree/master/0812-rotate-string) |
 | [0829-subdomain-visit-count](https://github.com/K0D1Z/problem-solving/tree/master/0829-subdomain-visit-count) |
@@ -103,6 +104,7 @@
 | [0171-excel-sheet-column-number](https://github.com/K0D1Z/problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0268-missing-number](https://github.com/K0D1Z/problem-solving/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/K0D1Z/problem-solving/tree/master/0367-valid-perfect-square) |
+| [0504-base-7](https://github.com/K0D1Z/problem-solving/tree/master/0504-base-7) |
 | [0592-fraction-addition-and-subtraction](https://github.com/K0D1Z/problem-solving/tree/master/0592-fraction-addition-and-subtraction) |
 | [1500-count-largest-group](https://github.com/K0D1Z/problem-solving/tree/master/1500-count-largest-group) |
 | [3625-stone-removal-game](https://github.com/K0D1Z/problem-solving/tree/master/3625-stone-removal-game) |
