@@ -61,6 +61,7 @@
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/K0D1Z/problem-solving/tree/master/0006-zigzag-conversion) |
+| [0151-reverse-words-in-a-string](https://github.com/K0D1Z/problem-solving/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/K0D1Z/problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/K0D1Z/problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0451-sort-characters-by-frequency](https://github.com/K0D1Z/problem-solving/tree/master/0451-sort-characters-by-frequency) |
@@ -80,6 +81,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/K0D1Z/problem-solving/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0151-reverse-words-in-a-string](https://github.com/K0D1Z/problem-solving/tree/master/0151-reverse-words-in-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/K0D1Z/problem-solving/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 ## Binary Search
