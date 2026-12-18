@@ -116,6 +116,7 @@
 | [0592-fraction-addition-and-subtraction](https://github.com/K0D1Z/problem-solving/tree/master/0592-fraction-addition-and-subtraction) |
 | [1500-count-largest-group](https://github.com/K0D1Z/problem-solving/tree/master/1500-count-largest-group) |
 | [3625-stone-removal-game](https://github.com/K0D1Z/problem-solving/tree/master/3625-stone-removal-game) |
+| [3995-gcd-of-odd-and-even-sums](https://github.com/K0D1Z/problem-solving/tree/master/3995-gcd-of-odd-and-even-sums) |
 ## Simulation
 |  |
 | ------- |
@@ -211,4 +212,8 @@
 |  |
 | ------- |
 | [0648-replace-words](https://github.com/K0D1Z/problem-solving/tree/master/0648-replace-words) |
+## Number Theory
+|  |
+| ------- |
+| [3995-gcd-of-odd-and-even-sums](https://github.com/K0D1Z/problem-solving/tree/master/3995-gcd-of-odd-and-even-sums) |
 <!---LeetCode Topics End-->
