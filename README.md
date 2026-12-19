@@ -6,6 +6,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/K0D1Z/problem-solving/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/K0D1Z/problem-solving/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/K0D1Z/problem-solving/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0500-keyboard-row](https://github.com/K0D1Z/problem-solving/tree/master/0500-keyboard-row) |
 | [0648-replace-words](https://github.com/K0D1Z/problem-solving/tree/master/0648-replace-words) |
@@ -85,6 +86,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/K0D1Z/problem-solving/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0151-reverse-words-in-a-string](https://github.com/K0D1Z/problem-solving/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/K0D1Z/problem-solving/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/K0D1Z/problem-solving/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 ## Binary Search
