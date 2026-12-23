@@ -79,6 +79,7 @@
 | [1112-find-words-that-can-be-formed-by-characters](https://github.com/K0D1Z/problem-solving/tree/master/1112-find-words-that-can-be-formed-by-characters) |
 | [1786-count-the-number-of-consistent-strings](https://github.com/K0D1Z/problem-solving/tree/master/1786-count-the-number-of-consistent-strings) |
 | [1797-goal-parser-interpretation](https://github.com/K0D1Z/problem-solving/tree/master/1797-goal-parser-interpretation) |
+| [1812-reformat-phone-number](https://github.com/K0D1Z/problem-solving/tree/master/1812-reformat-phone-number) |
 | [1944-truncate-sentence](https://github.com/K0D1Z/problem-solving/tree/master/1944-truncate-sentence) |
 | [1954-replace-all-digits-with-characters](https://github.com/K0D1Z/problem-solving/tree/master/1954-replace-all-digits-with-characters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/K0D1Z/problem-solving/tree/master/2243-check-if-all-as-appears-before-all-bs) |
