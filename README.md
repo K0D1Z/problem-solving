@@ -95,6 +95,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/K0D1Z/problem-solving/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/K0D1Z/problem-solving/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/0349-intersection-of-two-arrays) |
+| [2481-strictly-palindromic-number](https://github.com/K0D1Z/problem-solving/tree/master/2481-strictly-palindromic-number) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/K0D1Z/problem-solving/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 ## Binary Search
 |  |
@@ -125,6 +126,7 @@
 | [0504-base-7](https://github.com/K0D1Z/problem-solving/tree/master/0504-base-7) |
 | [0592-fraction-addition-and-subtraction](https://github.com/K0D1Z/problem-solving/tree/master/0592-fraction-addition-and-subtraction) |
 | [1500-count-largest-group](https://github.com/K0D1Z/problem-solving/tree/master/1500-count-largest-group) |
+| [2481-strictly-palindromic-number](https://github.com/K0D1Z/problem-solving/tree/master/2481-strictly-palindromic-number) |
 | [3625-stone-removal-game](https://github.com/K0D1Z/problem-solving/tree/master/3625-stone-removal-game) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/K0D1Z/problem-solving/tree/master/3995-gcd-of-odd-and-even-sums) |
 ## Simulation
@@ -232,6 +234,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/K0D1Z/problem-solving/tree/master/0319-bulb-switcher) |
+| [2481-strictly-palindromic-number](https://github.com/K0D1Z/problem-solving/tree/master/2481-strictly-palindromic-number) |
 ## Queue
 |  |
 | ------- |
