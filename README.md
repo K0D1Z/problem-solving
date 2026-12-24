@@ -33,6 +33,7 @@
 | [2902-max-pair-sum-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2902-max-pair-sum-in-an-array) |
 | [3206-find-common-elements-between-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/3206-find-common-elements-between-two-arrays) |
 | [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/K0D1Z/problem-solving/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
+| [4280-count-digit-appearances](https://github.com/K0D1Z/problem-solving/tree/master/4280-count-digit-appearances) |
 ## Hash Table
 |  |
 | ------- |
@@ -129,6 +130,7 @@
 | [2481-strictly-palindromic-number](https://github.com/K0D1Z/problem-solving/tree/master/2481-strictly-palindromic-number) |
 | [3625-stone-removal-game](https://github.com/K0D1Z/problem-solving/tree/master/3625-stone-removal-game) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/K0D1Z/problem-solving/tree/master/3995-gcd-of-odd-and-even-sums) |
+| [4280-count-digit-appearances](https://github.com/K0D1Z/problem-solving/tree/master/4280-count-digit-appearances) |
 ## Simulation
 |  |
 | ------- |
