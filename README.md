@@ -38,6 +38,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/K0D1Z/problem-solving/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/K0D1Z/problem-solving/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/K0D1Z/problem-solving/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/K0D1Z/problem-solving/tree/master/0500-keyboard-row) |
@@ -69,6 +70,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/K0D1Z/problem-solving/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/K0D1Z/problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/K0D1Z/problem-solving/tree/master/0171-excel-sheet-column-number) |
+| [0383-ransom-note](https://github.com/K0D1Z/problem-solving/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/K0D1Z/problem-solving/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/K0D1Z/problem-solving/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/K0D1Z/problem-solving/tree/master/0504-base-7) |
@@ -151,6 +153,7 @@
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/K0D1Z/problem-solving/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/K0D1Z/problem-solving/tree/master/0451-sort-characters-by-frequency) |
 | [0829-subdomain-visit-count](https://github.com/K0D1Z/problem-solving/tree/master/0829-subdomain-visit-count) |
 | [1112-find-words-that-can-be-formed-by-characters](https://github.com/K0D1Z/problem-solving/tree/master/1112-find-words-that-can-be-formed-by-characters) |
