@@ -34,6 +34,7 @@
 | [2902-max-pair-sum-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2902-max-pair-sum-in-an-array) |
 | [3206-find-common-elements-between-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/3206-find-common-elements-between-two-arrays) |
 | [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/K0D1Z/problem-solving/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
+| [4212-toggle-light-bulbs](https://github.com/K0D1Z/problem-solving/tree/master/4212-toggle-light-bulbs) |
 | [4280-count-digit-appearances](https://github.com/K0D1Z/problem-solving/tree/master/4280-count-digit-appearances) |
 ## Hash Table
 |  |
@@ -68,6 +69,7 @@
 | [2902-max-pair-sum-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2902-max-pair-sum-in-an-array) |
 | [3206-find-common-elements-between-two-arrays](https://github.com/K0D1Z/problem-solving/tree/master/3206-find-common-elements-between-two-arrays) |
 | [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/K0D1Z/problem-solving/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
+| [4212-toggle-light-bulbs](https://github.com/K0D1Z/problem-solving/tree/master/4212-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -120,6 +122,7 @@
 | [1741-sort-array-by-increasing-frequency](https://github.com/K0D1Z/problem-solving/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2892-check-if-array-is-good](https://github.com/K0D1Z/problem-solving/tree/master/2892-check-if-array-is-good) |
 | [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/K0D1Z/problem-solving/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
+| [4212-toggle-light-bulbs](https://github.com/K0D1Z/problem-solving/tree/master/4212-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -144,6 +147,7 @@
 | [2388-replace-elements-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2388-replace-elements-in-an-array) |
 | [3625-stone-removal-game](https://github.com/K0D1Z/problem-solving/tree/master/3625-stone-removal-game) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/K0D1Z/problem-solving/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4212-toggle-light-bulbs](https://github.com/K0D1Z/problem-solving/tree/master/4212-toggle-light-bulbs) |
 ## Euclidean Algorithm
 |  |
 | ------- |
