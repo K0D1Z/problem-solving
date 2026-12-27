@@ -95,6 +95,7 @@
 | [1954-replace-all-digits-with-characters](https://github.com/K0D1Z/problem-solving/tree/master/1954-replace-all-digits-with-characters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/K0D1Z/problem-solving/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/K0D1Z/problem-solving/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4275-traffic-signal-color](https://github.com/K0D1Z/problem-solving/tree/master/4275-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -138,6 +139,7 @@
 | [2481-strictly-palindromic-number](https://github.com/K0D1Z/problem-solving/tree/master/2481-strictly-palindromic-number) |
 | [3625-stone-removal-game](https://github.com/K0D1Z/problem-solving/tree/master/3625-stone-removal-game) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/K0D1Z/problem-solving/tree/master/3995-gcd-of-odd-and-even-sums) |
+| [4275-traffic-signal-color](https://github.com/K0D1Z/problem-solving/tree/master/4275-traffic-signal-color) |
 | [4280-count-digit-appearances](https://github.com/K0D1Z/problem-solving/tree/master/4280-count-digit-appearances) |
 ## Simulation
 |  |
@@ -148,6 +150,7 @@
 | [3625-stone-removal-game](https://github.com/K0D1Z/problem-solving/tree/master/3625-stone-removal-game) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/K0D1Z/problem-solving/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4212-toggle-light-bulbs](https://github.com/K0D1Z/problem-solving/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/K0D1Z/problem-solving/tree/master/4275-traffic-signal-color) |
 ## Euclidean Algorithm
 |  |
 | ------- |
