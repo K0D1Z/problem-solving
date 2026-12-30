@@ -206,12 +206,14 @@
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Breadth-First Search
 |  |
@@ -232,6 +234,7 @@
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
 ## Matrix
 |  |
 | ------- |
@@ -259,4 +262,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/K0D1Z/problem-solving/tree/master/0387-first-unique-character-in-a-string) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
