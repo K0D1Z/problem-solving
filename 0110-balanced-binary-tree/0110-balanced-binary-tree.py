@@ -9,18 +9,8 @@ class Solution:
         def dfs(curr):
             if curr is None:
                 return 0
-            
-            left = dfs(curr.left)
-            right = dfs(curr.right)
-
-            if left == -1 or right == -1:
+            left, right = dfs(curr.left), dfs(curr.right)
+            if left == -1 or right == -1 or abs(left - right) > 1:
                 return -1
-
-            if abs(left - right) > 1:
-                return -1
-
             return 1 + max(left, right)
-
-        if dfs(root) == -1:
-            return False
-        return True
+        return dfs(root) != -1
