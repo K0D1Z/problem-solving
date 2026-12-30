@@ -13,16 +13,14 @@ class Solution:
             left = dfs(curr.left)
             right = dfs(curr.right)
 
+            if left == -1 or right == -1:
+                return -1
+
+            if abs(left - right) > 1:
+                return -1
+
             return 1 + max(left, right)
 
-        if root is None:
-            return True
-
-        left = dfs(root.left)
-        right = dfs(root.right)
-
-        if abs(left - right) > 1:
+        if dfs(root) == -1:
             return False
-
-        return self.isBalanced(root.left) and self.isBalanced(root.right) 
-        
+        return True
