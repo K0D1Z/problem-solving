@@ -26,6 +26,7 @@
 | [1848-sum-of-unique-elements](https://github.com/K0D1Z/problem-solving/tree/master/1848-sum-of-unique-elements) |
 | [1944-truncate-sentence](https://github.com/K0D1Z/problem-solving/tree/master/1944-truncate-sentence) |
 | [2159-two-out-of-three](https://github.com/K0D1Z/problem-solving/tree/master/2159-two-out-of-three) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/K0D1Z/problem-solving/tree/master/2308-divide-array-into-equal-pairs) |
 | [2312-most-frequent-number-following-key-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2312-most-frequent-number-following-key-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2388-replace-elements-in-an-array) |
@@ -61,6 +62,7 @@
 | [1786-count-the-number-of-consistent-strings](https://github.com/K0D1Z/problem-solving/tree/master/1786-count-the-number-of-consistent-strings) |
 | [1848-sum-of-unique-elements](https://github.com/K0D1Z/problem-solving/tree/master/1848-sum-of-unique-elements) |
 | [2159-two-out-of-three](https://github.com/K0D1Z/problem-solving/tree/master/2159-two-out-of-three) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/K0D1Z/problem-solving/tree/master/2308-divide-array-into-equal-pairs) |
 | [2312-most-frequent-number-following-key-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2312-most-frequent-number-following-key-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2388-replace-elements-in-an-array) |
@@ -93,6 +95,7 @@
 | [1812-reformat-phone-number](https://github.com/K0D1Z/problem-solving/tree/master/1812-reformat-phone-number) |
 | [1944-truncate-sentence](https://github.com/K0D1Z/problem-solving/tree/master/1944-truncate-sentence) |
 | [1954-replace-all-digits-with-characters](https://github.com/K0D1Z/problem-solving/tree/master/1954-replace-all-digits-with-characters) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/K0D1Z/problem-solving/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/K0D1Z/problem-solving/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4275-traffic-signal-color](https://github.com/K0D1Z/problem-solving/tree/master/4275-traffic-signal-color) |
@@ -180,6 +183,7 @@
 | [1500-count-largest-group](https://github.com/K0D1Z/problem-solving/tree/master/1500-count-largest-group) |
 | [1786-count-the-number-of-consistent-strings](https://github.com/K0D1Z/problem-solving/tree/master/1786-count-the-number-of-consistent-strings) |
 | [1848-sum-of-unique-elements](https://github.com/K0D1Z/problem-solving/tree/master/1848-sum-of-unique-elements) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/K0D1Z/problem-solving/tree/master/2308-divide-array-into-equal-pairs) |
 | [2312-most-frequent-number-following-key-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2312-most-frequent-number-following-key-in-an-array) |
 ## String Matching
