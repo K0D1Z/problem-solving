@@ -189,6 +189,7 @@
 ## String Matching
 |  |
 | ------- |
+| [0572-subtree-of-another-tree](https://github.com/K0D1Z/problem-solving/tree/master/0572-subtree-of-another-tree) |
 | [0812-rotate-string](https://github.com/K0D1Z/problem-solving/tree/master/0812-rotate-string) |
 ## Pigeonhole Principle
 |  |
@@ -208,6 +209,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/K0D1Z/problem-solving/tree/master/0572-subtree-of-another-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Depth-First Search
 |  |
@@ -216,6 +218,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/K0D1Z/problem-solving/tree/master/0572-subtree-of-another-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
 ## Breadth-First Search
 |  |
@@ -238,6 +241,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/K0D1Z/problem-solving/tree/master/0572-subtree-of-another-tree) |
 ## Matrix
 |  |
 | ------- |
@@ -273,4 +277,8 @@
 |  |
 | ------- |
 | [1916-find-center-of-star-graph](https://github.com/K0D1Z/problem-solving/tree/master/1916-find-center-of-star-graph) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/K0D1Z/problem-solving/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
