@@ -269,4 +269,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/K0D1Z/problem-solving/tree/master/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
