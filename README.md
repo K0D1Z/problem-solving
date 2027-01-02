@@ -215,6 +215,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/K0D1Z/problem-solving/tree/master/0572-subtree-of-another-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
+| [1544-count-good-nodes-in-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/1544-count-good-nodes-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -225,12 +226,14 @@
 | [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/K0D1Z/problem-solving/tree/master/0572-subtree-of-another-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
+| [1544-count-good-nodes-in-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/1544-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/K0D1Z/problem-solving/tree/master/0102-binary-tree-level-order-traversal) |
 | [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 | [0690-employee-importance](https://github.com/K0D1Z/problem-solving/tree/master/0690-employee-importance) |
+| [1544-count-good-nodes-in-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/1544-count-good-nodes-in-binary-tree) |
 ## Stack
 |  |
 | ------- |
@@ -250,6 +253,7 @@
 | [0226-invert-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/K0D1Z/problem-solving/tree/master/0572-subtree-of-another-tree) |
+| [1544-count-good-nodes-in-binary-tree](https://github.com/K0D1Z/problem-solving/tree/master/1544-count-good-nodes-in-binary-tree) |
 ## Matrix
 |  |
 | ------- |
