@@ -61,6 +61,7 @@
 | [1741-sort-array-by-increasing-frequency](https://github.com/K0D1Z/problem-solving/tree/master/1741-sort-array-by-increasing-frequency) |
 | [1786-count-the-number-of-consistent-strings](https://github.com/K0D1Z/problem-solving/tree/master/1786-count-the-number-of-consistent-strings) |
 | [1848-sum-of-unique-elements](https://github.com/K0D1Z/problem-solving/tree/master/1848-sum-of-unique-elements) |
+| [1904-second-largest-digit-in-a-string](https://github.com/K0D1Z/problem-solving/tree/master/1904-second-largest-digit-in-a-string) |
 | [2159-two-out-of-three](https://github.com/K0D1Z/problem-solving/tree/master/2159-two-out-of-three) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/K0D1Z/problem-solving/tree/master/2308-divide-array-into-equal-pairs) |
@@ -93,6 +94,7 @@
 | [1786-count-the-number-of-consistent-strings](https://github.com/K0D1Z/problem-solving/tree/master/1786-count-the-number-of-consistent-strings) |
 | [1797-goal-parser-interpretation](https://github.com/K0D1Z/problem-solving/tree/master/1797-goal-parser-interpretation) |
 | [1812-reformat-phone-number](https://github.com/K0D1Z/problem-solving/tree/master/1812-reformat-phone-number) |
+| [1904-second-largest-digit-in-a-string](https://github.com/K0D1Z/problem-solving/tree/master/1904-second-largest-digit-in-a-string) |
 | [1944-truncate-sentence](https://github.com/K0D1Z/problem-solving/tree/master/1944-truncate-sentence) |
 | [1954-replace-all-digits-with-characters](https://github.com/K0D1Z/problem-solving/tree/master/1954-replace-all-digits-with-characters) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/K0D1Z/problem-solving/tree/master/2163-kth-distinct-string-in-an-array) |
